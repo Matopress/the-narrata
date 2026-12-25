@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-25T09:56:14.331127+00:00",
+ "updated": "2026-12-25T17:06:43.855416+00:00",
  "cities": [
   {
    "name": "Kampala",
    "group": "East Africa",
    "now": {
-    "temp": 25.7,
-    "symbol": "fair"
+    "temp": 22.6,
+    "symbol": "clearsky"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 26.0,
-     "min": 22.1,
-     "symbol": "clearsky"
+     "max": 22.6,
+     "min": 21.9,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-26",
-     "max": 26.1,
+     "max": 26.0,
      "min": 20.1,
      "symbol": "lightrainshowers"
     },
     {
      "date": "2026-12-27",
-     "max": 25.2,
-     "min": 19.0,
-     "symbol": "lightrainshowers"
+     "max": 24.8,
+     "min": 19.4,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-28",
-     "max": 24.7,
-     "min": 21.4,
-     "symbol": "lightrainshowers"
+     "max": 25.0,
+     "min": 20.4,
+     "symbol": "lightrain"
     },
     {
      "date": "2026-12-29",
      "max": 26.1,
-     "min": 20.7,
+     "min": 21.1,
      "symbol": "lightrainshowers"
     }
    ]
@@ -45,38 +45,38 @@
    "name": "Entebbe",
    "group": "East Africa",
    "now": {
-    "temp": 24.5,
-    "symbol": "lightrainshowers"
+    "temp": 23.5,
+    "symbol": "clearsky"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 25.1,
+     "max": 23.9,
      "min": 23.5,
-     "symbol": "clearsky"
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-26",
-     "max": 24.7,
-     "min": 21.4,
+     "max": 24.6,
+     "min": 21.5,
      "symbol": "lightrainshowers"
     },
     {
      "date": "2026-12-27",
-     "max": 24.9,
-     "min": 20.0,
-     "symbol": "partlycloudy"
+     "max": 24.2,
+     "min": 20.7,
+     "symbol": "fair"
     },
     {
      "date": "2026-12-28",
-     "max": 24.8,
-     "min": 22.5,
+     "max": 24.5,
+     "min": 21.1,
      "symbol": "lightrain"
     },
     {
      "date": "2026-12-29",
      "max": 25.2,
-     "min": 22.4,
+     "min": 23.1,
      "symbol": "lightrainshowers"
     }
    ]
@@ -85,38 +85,38 @@
    "name": "Jinja",
    "group": "East Africa",
    "now": {
-    "temp": 25.4,
+    "temp": 23.4,
     "symbol": "fair"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 26.3,
-     "min": 22.9,
-     "symbol": "clearsky"
+     "max": 23.4,
+     "min": 23.0,
+     "symbol": "fair"
     },
     {
      "date": "2026-12-26",
      "max": 25.3,
-     "min": 20.1,
+     "min": 19.9,
      "symbol": "lightrainshowers"
     },
     {
      "date": "2026-12-27",
      "max": 24.7,
-     "min": 19.0,
-     "symbol": "partlycloudy"
+     "min": 19.9,
+     "symbol": "rainshowers"
     },
     {
      "date": "2026-12-28",
-     "max": 25.5,
-     "min": 22.1,
+     "max": 24.3,
+     "min": 20.5,
      "symbol": "lightrain"
     },
     {
      "date": "2026-12-29",
      "max": 26.5,
-     "min": 22.0,
+     "min": 22.5,
      "symbol": "fair"
     }
    ]
@@ -125,38 +125,38 @@
    "name": "Nairobi",
    "group": "East Africa",
    "now": {
-    "temp": 21.0,
+    "temp": 18.1,
     "symbol": "lightrainshowers"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 24.2,
-     "min": 16.7,
-     "symbol": "lightrainshowers"
+     "max": 18.1,
+     "min": 17.2,
+     "symbol": "lightrain"
     },
     {
      "date": "2026-12-26",
-     "max": 24.6,
-     "min": 16.4,
-     "symbol": "rainshowers"
-    },
-    {
-     "date": "2026-12-27",
-     "max": 24.7,
-     "min": 16.4,
+     "max": 23.8,
+     "min": 16.3,
      "symbol": "lightrainshowers"
     },
     {
+     "date": "2026-12-27",
+     "max": 25.2,
+     "min": 16.3,
+     "symbol": "rainshowers"
+    },
+    {
      "date": "2026-12-28",
-     "max": 23.9,
-     "min": 16.4,
+     "max": 23.3,
+     "min": 16.3,
      "symbol": "lightrainshowers"
     },
     {
      "date": "2026-12-29",
-     "max": 24.4,
-     "min": 14.7,
+     "max": 23.8,
+     "min": 15.6,
      "symbol": "clearsky"
     }
    ]
@@ -165,39 +165,39 @@
    "name": "Mombasa",
    "group": "East Africa",
    "now": {
-    "temp": 31.6,
-    "symbol": "lightrainshowers"
+    "temp": 28.0,
+    "symbol": "fair"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 31.6,
-     "min": 26.4,
-     "symbol": "fair"
-    },
-    {
-     "date": "2026-12-26",
-     "max": 29.8,
-     "min": 24.7,
+     "max": 28.2,
+     "min": 27.8,
      "symbol": "rainshowers"
     },
     {
+     "date": "2026-12-26",
+     "max": 30.1,
+     "min": 24.2,
+     "symbol": "lightrainshowers"
+    },
+    {
      "date": "2026-12-27",
-     "max": 28.9,
-     "min": 23.7,
+     "max": 29.3,
+     "min": 24.6,
      "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-28",
-     "max": 30.1,
-     "min": 25.3,
+     "max": 29.1,
+     "min": 24.8,
      "symbol": "rainshowers"
     },
     {
      "date": "2026-12-29",
-     "max": 30.2,
-     "min": 25.0,
-     "symbol": "lightrainshowers"
+     "max": 30.0,
+     "min": 25.4,
+     "symbol": "lightrain"
     }
    ]
   },
@@ -205,39 +205,39 @@
    "name": "Dar es Salaam",
    "group": "East Africa",
    "now": {
-    "temp": 30.1,
-    "symbol": "lightrainshowers"
+    "temp": 26.6,
+    "symbol": "partlycloudy"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 30.1,
-     "min": 26.3,
-     "symbol": "partlycloudy"
+     "max": 26.7,
+     "min": 26.6,
+     "symbol": "rainshowers"
     },
     {
      "date": "2026-12-26",
-     "max": 29.1,
-     "min": 24.0,
+     "max": 28.0,
+     "min": 23.4,
      "symbol": "rainshowers"
     },
     {
      "date": "2026-12-27",
-     "max": 30.2,
+     "max": 29.4,
      "min": 23.1,
-     "symbol": "heavyrain"
-    },
-    {
-     "date": "2026-12-28",
-     "max": 28.2,
-     "min": 24.3,
      "symbol": "rainshowers"
     },
     {
+     "date": "2026-12-28",
+     "max": 27.8,
+     "min": 23.6,
+     "symbol": "heavyrain"
+    },
+    {
      "date": "2026-12-29",
-     "max": 27.9,
-     "min": 24.7,
-     "symbol": "rain"
+     "max": 28.3,
+     "min": 24.8,
+     "symbol": "lightrain"
     }
    ]
   },
@@ -245,38 +245,38 @@
    "name": "Kigali",
    "group": "East Africa",
    "now": {
-    "temp": 22.1,
+    "temp": 19.1,
     "symbol": "fair"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 24.2,
-     "min": 17.6,
-     "symbol": "fair"
+     "max": 19.1,
+     "min": 16.5,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-26",
-     "max": 23.9,
-     "min": 16.0,
+     "max": 23.1,
+     "min": 15.3,
      "symbol": "rainshowers"
     },
     {
      "date": "2026-12-27",
      "max": 23.6,
-     "min": 15.1,
-     "symbol": "lightrainshowers"
+     "min": 16.1,
+     "symbol": "fair"
     },
     {
      "date": "2026-12-28",
-     "max": 24.6,
-     "min": 15.5,
-     "symbol": "cloudy"
+     "max": 24.5,
+     "min": 16.0,
+     "symbol": "fair"
     },
     {
      "date": "2026-12-29",
-     "max": 25.5,
-     "min": 16.0,
+     "max": 25.1,
+     "min": 15.6,
      "symbol": "lightrainshowers"
     }
    ]
@@ -285,38 +285,38 @@
    "name": "Addis Ababa",
    "group": "East Africa",
    "now": {
-    "temp": 21.5,
-    "symbol": "partlycloudy"
+    "temp": 16.4,
+    "symbol": "fair"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 22.9,
-     "min": 14.0,
-     "symbol": "fair"
+     "max": 16.4,
+     "min": 14.5,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-26",
-     "max": 22.9,
-     "min": 11.4,
+     "max": 23.3,
+     "min": 11.3,
      "symbol": "fair"
     },
     {
      "date": "2026-12-27",
-     "max": 24.2,
-     "min": 11.2,
+     "max": 24.3,
+     "min": 11.0,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-28",
-     "max": 23.6,
-     "min": 12.1,
+     "max": 24.1,
+     "min": 11.8,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-29",
      "max": 24.3,
-     "min": 12.1,
+     "min": 12.0,
      "symbol": "clearsky"
     }
    ]
@@ -325,39 +325,39 @@
    "name": "Juba",
    "group": "East Africa",
    "now": {
-    "temp": 37.5,
+    "temp": 35.9,
     "symbol": "clearsky"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 40.4,
-     "min": 31.7,
-     "symbol": "fair"
+     "max": 35.9,
+     "min": 32.2,
+     "symbol": "clearsky"
     },
     {
      "date": "2026-12-26",
-     "max": 38.9,
-     "min": 26.8,
-     "symbol": "fair"
+     "max": 38.5,
+     "min": 26.7,
+     "symbol": "clearsky"
     },
     {
      "date": "2026-12-27",
-     "max": 38.9,
-     "min": 27.1,
-     "symbol": "partlycloudy"
-    },
-    {
-     "date": "2026-12-28",
-     "max": 38.5,
-     "min": 29.1,
+     "max": 39.0,
+     "min": 27.2,
      "symbol": "fair"
     },
     {
+     "date": "2026-12-28",
+     "max": 38.1,
+     "min": 27.1,
+     "symbol": "cloudy"
+    },
+    {
      "date": "2026-12-29",
-     "max": 39.6,
-     "min": 29.7,
-     "symbol": "partlycloudy"
+     "max": 39.8,
+     "min": 29.1,
+     "symbol": "cloudy"
     }
    ]
   },
@@ -365,38 +365,38 @@
    "name": "Lagos",
    "group": "Africa",
    "now": {
-    "temp": 29.8,
-    "symbol": "lightrainshowers"
+    "temp": 30.2,
+    "symbol": "clearsky"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 30.7,
+     "max": 30.2,
      "min": 28.0,
-     "symbol": "lightrainshowers"
+     "symbol": "clearsky"
     },
     {
      "date": "2026-12-26",
-     "max": 32.2,
-     "min": 26.7,
-     "symbol": "fair"
+     "max": 32.5,
+     "min": 26.8,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-27",
-     "max": 32.1,
-     "min": 26.4,
+     "max": 31.0,
+     "min": 26.8,
      "symbol": "fair"
     },
     {
      "date": "2026-12-28",
-     "max": 30.6,
+     "max": 30.3,
      "min": 27.1,
      "symbol": "lightrain"
     },
     {
      "date": "2026-12-29",
-     "max": 31.3,
-     "min": 26.8,
+     "max": 30.2,
+     "min": 27.0,
      "symbol": "fair"
     }
    ]
@@ -405,39 +405,39 @@
    "name": "Cairo",
    "group": "Africa",
    "now": {
-    "temp": 21.7,
-    "symbol": "partlycloudy"
+    "temp": 20.6,
+    "symbol": "cloudy"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 24.4,
-     "min": 16.3,
+     "max": 20.6,
+     "min": 16.7,
      "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-26",
-     "max": 20.5,
-     "min": 10.7,
+     "max": 20.4,
+     "min": 11.2,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-27",
      "max": 19.0,
-     "min": 8.6,
-     "symbol": "clearsky"
+     "min": 8.7,
+     "symbol": "fair"
     },
     {
      "date": "2026-12-28",
-     "max": 19.0,
-     "min": 10.4,
+     "max": 19.2,
+     "min": 10.0,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-29",
-     "max": 18.8,
-     "min": 10.8,
-     "symbol": "partlycloudy"
+     "max": 19.1,
+     "min": 10.9,
+     "symbol": "cloudy"
     }
    ]
   },
@@ -445,39 +445,39 @@
    "name": "Johannesburg",
    "group": "Africa",
    "now": {
-    "temp": 18.4,
-    "symbol": "partlycloudy"
+    "temp": 19.9,
+    "symbol": "fair"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 19.8,
-     "min": 15.5,
-     "symbol": "partlycloudy"
+     "max": 19.9,
+     "min": 17.1,
+     "symbol": "fair"
     },
     {
      "date": "2026-12-26",
-     "max": 25.6,
-     "min": 13.2,
-     "symbol": "partlycloudy"
+     "max": 27.0,
+     "min": 14.3,
+     "symbol": "cloudy"
     },
     {
      "date": "2026-12-27",
-     "max": 29.3,
-     "min": 17.3,
+     "max": 29.4,
+     "min": 19.3,
      "symbol": "rainshowers"
     },
     {
      "date": "2026-12-28",
-     "max": 25.5,
-     "min": 17.6,
-     "symbol": "rainshowers"
+     "max": 26.7,
+     "min": 17.3,
+     "symbol": "lightrainshowers"
     },
     {
      "date": "2026-12-29",
-     "max": 25.6,
-     "min": 16.6,
-     "symbol": "cloudy"
+     "max": 27.4,
+     "min": 17.4,
+     "symbol": "lightrain"
     }
    ]
   },
@@ -485,39 +485,39 @@
    "name": "Cape Town",
    "group": "Africa",
    "now": {
-    "temp": 35.8,
+    "temp": 33.3,
     "symbol": "clearsky"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 36.7,
-     "min": 24.5,
+     "max": 33.3,
+     "min": 24.4,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-26",
-     "max": 23.8,
-     "min": 16.1,
-     "symbol": "fair"
+     "max": 23.7,
+     "min": 15.1,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-27",
-     "max": 29.8,
-     "min": 16.7,
+     "max": 30.0,
+     "min": 17.2,
      "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-28",
-     "max": 23.9,
-     "min": 18.4,
+     "max": 24.2,
+     "min": 17.5,
      "symbol": "cloudy"
     },
     {
      "date": "2026-12-29",
-     "max": 23.1,
-     "min": 16.9,
-     "symbol": "cloudy"
+     "max": 23.7,
+     "min": 17.3,
+     "symbol": "partlycloudy"
     }
    ]
   },
@@ -525,39 +525,39 @@
    "name": "Accra",
    "group": "Africa",
    "now": {
-    "temp": 29.8,
+    "temp": 30.3,
     "symbol": "clearsky"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 32.2,
+     "max": 30.3,
      "min": 27.3,
-     "symbol": "lightrainshowers"
+     "symbol": "clearsky"
     },
     {
      "date": "2026-12-26",
-     "max": 33.1,
-     "min": 25.3,
-     "symbol": "lightrainshowers"
+     "max": 33.7,
+     "min": 25.4,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-27",
-     "max": 32.3,
-     "min": 25.5,
+     "max": 31.1,
+     "min": 25.9,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-28",
-     "max": 31.8,
-     "min": 26.0,
+     "max": 32.9,
+     "min": 25.7,
      "symbol": "lightrainshowers"
     },
     {
      "date": "2026-12-29",
-     "max": 30.9,
-     "min": 26.1,
-     "symbol": "lightrain"
+     "max": 31.1,
+     "min": 26.0,
+     "symbol": "rainshowers"
     }
    ]
   },
@@ -565,39 +565,39 @@
    "name": "Kinshasa",
    "group": "Africa",
    "now": {
-    "temp": 27.2,
-    "symbol": "cloudy"
+    "temp": 29.2,
+    "symbol": "fair"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 28.5,
-     "min": 25.3,
+     "max": 29.2,
+     "min": 24.5,
      "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-26",
-     "max": 30.0,
-     "min": 22.2,
-     "symbol": "fair"
+     "max": 29.8,
+     "min": 21.9,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-27",
-     "max": 30.3,
-     "min": 22.1,
-     "symbol": "rainshowers"
+     "max": 30.5,
+     "min": 23.3,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-28",
-     "max": 29.2,
-     "min": 23.3,
-     "symbol": "rain"
+     "max": 29.9,
+     "min": 22.6,
+     "symbol": "lightrain"
     },
     {
      "date": "2026-12-29",
-     "max": 29.3,
-     "min": 23.2,
-     "symbol": "rain"
+     "max": 29.0,
+     "min": 23.3,
+     "symbol": "cloudy"
     }
    ]
   },
@@ -605,39 +605,39 @@
    "name": "London",
    "group": "World",
    "now": {
-    "temp": 11.7,
-    "symbol": "cloudy"
+    "temp": 12.6,
+    "symbol": "partlycloudy"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 13.8,
+     "max": 12.6,
      "min": 11.4,
-     "symbol": "partlycloudy"
+     "symbol": "cloudy"
     },
     {
      "date": "2026-12-26",
      "max": 12.5,
-     "min": 6.0,
+     "min": 5.8,
      "symbol": "rainshowers"
     },
     {
      "date": "2026-12-27",
-     "max": 10.5,
-     "min": 4.5,
+     "max": 11.0,
+     "min": 4.3,
      "symbol": "cloudy"
     },
     {
      "date": "2026-12-28",
-     "max": 10.5,
-     "min": 8.7,
-     "symbol": "fair"
+     "max": 10.7,
+     "min": 8.5,
+     "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-29",
-     "max": 10.3,
-     "min": 7.2,
-     "symbol": "lightrainshowers"
+     "max": 10.0,
+     "min": 8.2,
+     "symbol": "fair"
     }
    ]
   },
@@ -645,39 +645,39 @@
    "name": "New York",
    "group": "World",
    "now": {
-    "temp": 7.9,
-    "symbol": "rain"
+    "temp": 4.1,
+    "symbol": "clearsky"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 7.9,
-     "min": 0.4,
+     "max": 4.1,
+     "min": 0.7,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-26",
-     "max": 6.6,
-     "min": -0.7,
+     "max": 6.7,
+     "min": -0.6,
      "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-27",
-     "max": 8.4,
+     "max": 6.3,
      "min": 0.6,
      "symbol": "cloudy"
     },
     {
      "date": "2026-12-28",
-     "max": 10.4,
-     "min": 6.9,
-     "symbol": "lightrain"
+     "max": 11.5,
+     "min": 5.9,
+     "symbol": "heavyrain"
     },
     {
      "date": "2026-12-29",
-     "max": 5.6,
-     "min": 2.3,
-     "symbol": "fair"
+     "max": 6.6,
+     "min": 2.8,
+     "symbol": "partlycloudy"
     }
    ]
   },
@@ -685,38 +685,38 @@
    "name": "Dubai",
    "group": "World",
    "now": {
-    "temp": 23.8,
+    "temp": 19.0,
     "symbol": "clearsky"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 23.9,
-     "min": 17.6,
+     "max": 19.0,
+     "min": 17.3,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-26",
-     "max": 22.9,
-     "min": 14.2,
+     "max": 23.1,
+     "min": 14.0,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-27",
-     "max": 24.0,
-     "min": 13.1,
+     "max": 24.1,
+     "min": 12.9,
      "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-28",
-     "max": 22.2,
-     "min": 14.4,
-     "symbol": "partlycloudy"
+     "max": 21.7,
+     "min": 13.3,
+     "symbol": "cloudy"
     },
     {
      "date": "2026-12-29",
-     "max": 21.6,
-     "min": 16.0,
+     "max": 21.7,
+     "min": 15.5,
      "symbol": "cloudy"
     }
    ]
@@ -725,38 +725,38 @@
    "name": "Mumbai",
    "group": "World",
    "now": {
-    "temp": 30.1,
+    "temp": 23.3,
     "symbol": "partlycloudy"
    },
    "days": [
     {
      "date": "2026-12-25",
-     "max": 30.1,
-     "min": 23.3,
+     "max": 23.3,
+     "min": 22.9,
      "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-26",
-     "max": 29.4,
-     "min": 21.7,
+     "max": 28.8,
+     "min": 21.5,
      "symbol": "partlycloudy"
     },
     {
      "date": "2026-12-27",
-     "max": 29.0,
-     "min": 20.9,
+     "max": 28.9,
+     "min": 20.4,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-28",
-     "max": 27.5,
-     "min": 20.9,
+     "max": 27.3,
+     "min": 19.5,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-29",
-     "max": 28.0,
-     "min": 19.7,
+     "max": 28.5,
+     "min": 19.6,
      "symbol": "clearsky"
     }
    ]
@@ -765,39 +765,39 @@
    "name": "Beijing",
    "group": "World",
    "now": {
-    "temp": -7.0,
+    "temp": -9.7,
     "symbol": "clearsky"
    },
    "days": [
     {
-     "date": "2026-12-25",
-     "max": -7.0,
-     "min": -9.6,
-     "symbol": "clearsky"
-    },
-    {
      "date": "2026-12-26",
      "max": -2.5,
-     "min": -11.5,
+     "min": -11.9,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-27",
-     "max": 0.4,
-     "min": -10.5,
+     "max": 0.5,
+     "min": -10.4,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-28",
-     "max": 1.3,
-     "min": -5.9,
-     "symbol": "clearsky"
+     "max": 1.2,
+     "min": -6.1,
+     "symbol": "fair"
     },
     {
      "date": "2026-12-29",
-     "max": 1.6,
-     "min": -7.9,
+     "max": 1.8,
+     "min": -8.1,
      "symbol": "clearsky"
+    },
+    {
+     "date": "2026-12-30",
+     "max": 1.1,
+     "min": -7.0,
+     "symbol": "partlycloudy"
     }
    ]
   },
@@ -805,38 +805,38 @@
    "name": "Tokyo",
    "group": "World",
    "now": {
-    "temp": 6.3,
-    "symbol": "cloudy"
+    "temp": 3.2,
+    "symbol": "fog"
    },
    "days": [
     {
-     "date": "2026-12-25",
-     "max": 6.3,
-     "min": 3.7,
-     "symbol": "fog"
-    },
-    {
      "date": "2026-12-26",
-     "max": 6.3,
-     "min": -0.2,
+     "max": 6.2,
+     "min": -0.3,
      "symbol": "lightsleet"
     },
     {
      "date": "2026-12-27",
      "max": 4.7,
-     "min": -2.8,
+     "min": -2.9,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-28",
-     "max": 7.4,
-     "min": -1.8,
+     "max": 7.6,
+     "min": -1.9,
      "symbol": "clearsky"
     },
     {
      "date": "2026-12-29",
-     "max": 10.2,
-     "min": -0.3,
+     "max": 10.0,
+     "min": -0.5,
+     "symbol": "clearsky"
+    },
+    {
+     "date": "2026-12-30",
+     "max": 8.7,
+     "min": 0.8,
      "symbol": "clearsky"
     }
    ]

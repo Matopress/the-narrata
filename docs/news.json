@@ -1,6 +1,314 @@
 {
- "updated": "2026-12-27T21:15:53.825776+00:00",
+ "updated": "2026-12-28T01:28:57.191662+00:00",
  "stories": [
+  {
+   "id": "1f2bc68b96ef0af9",
+   "title": "Rashford ends two-year wait for Man Utd goal",
+   "source": "Nile Post",
+   "url": "https://nilepost.co.ug/sports/397053/rashford-ends-two-year-wait-for-man-utd-goal",
+   "published": "2026-12-28T01:25:34+00:00",
+   "snippet": "",
+   "image": "https://nilepost.co.ug/new_cms/wp-content/uploads/2026/12/481c1f89-ca08-4d64-8573-cf559780bb60.jpg",
+   "region": "Uganda",
+   "category": "Sports"
+  },
+  {
+   "id": "fc34d0f69edfe9cf",
+   "title": "Arsenal frustrated by struggling Crystal Palace",
+   "source": "Nile Post",
+   "url": "https://nilepost.co.ug/sports/397050/arsenal-frustrated-by-struggling-crystal-palace",
+   "published": "2026-12-28T01:23:42+00:00",
+   "snippet": "",
+   "image": "https://nilepost.co.ug/new_cms/wp-content/uploads/2026/12/getty-2311925630.webp",
+   "region": "Uganda",
+   "category": "General"
+  },
+  {
+   "id": "4f43da47f21a9d80",
+   "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+   "published": "2026-12-28T00:52:59+00:00",
+   "snippet": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+   "image": null,
+   "region": "World",
+   "category": "Politics"
+  },
+  {
+   "id": "bccc1e75704e004d",
+   "title": "Serbia’s Saicic set to win presidential vote",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+   "published": "2026-12-28T00:37:14+00:00",
+   "snippet": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+   "image": null,
+   "region": "World",
+   "category": "Politics"
+  },
+  {
+   "id": "bf2e9f0ae0283625",
+   "title": "After France, who will shape the Sahel?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+   "published": "2026-12-28T00:33:07+00:00",
+   "snippet": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+   "image": null,
+   "region": "Africa",
+   "category": "Health"
+  },
+  {
+   "id": "d6e4909014690ace",
+   "title": "China increasingly attractive to young Africans seeking study, career opportunities",
+   "source": "People's Daily Online",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4eHRHeHJyYzQ2N29wMkZFTkxHOHNGblBzT1E0OGpBSFJ3VVp5aXh2U2c5TkdtRzd4Y3ozejU1RUFQeWVpTEtwTldDa2RfN1QwWk9Ua1EwRlRfeFh2MlgyQjdsbw?oc=5",
+   "published": "2026-12-28T00:26:00+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
+  },
+  {
+   "id": "37949574526f6cdb",
+   "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+   "published": "2026-12-28T00:17:14+00:00",
+   "snippet": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+   "image": null,
+   "region": "World",
+   "category": "Politics"
+  },
+  {
+   "id": "3dff2e11bbc67f63",
+   "title": "Morocco to host Africa Flag Football Championships in June 2027",
+   "source": "Sport News Africa",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1ZpZGhHT0xmYmNCazZlLVBEYXVPMWJzNkxfZVRoTlhueFplVlc2b2F4ZzAtS1NveGxHYkw2bGQyMUtXanpyRjQwRmh5VHFLdDBXRUZEREpZM0VBajMxOXRDZFBiNTdwbWoySmNtT05BRkNTV0VuQzZKeFBIMU1fRTRzNkVpWEY2dkxiNDVPOC0zTXlpRmQwVHlMcmZtcVhxRFE?oc=5",
+   "published": "2026-12-28T00:17:02+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "Sports"
+  },
+  {
+   "id": "b3c4377f8c578c5d",
+   "title": "Kenya's Segera Retreat opens an observatory",
+   "source": "Travel Weekly",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGp6cURMR2ZhaVFQSUpWQVl2REdSLXRybElCTndmcmgyQzJJaEM2N2RvUzNnQlhHSF85N1Y2OVRYWGc2dzRuWkx6YXBDN2dlZXdGZlJDOXpHamtCem0zNVNiZWVJZThIdnJDcmhCWmIxVVBHcWZCS2o0VS14LVI5TVI3VGtEQ2JVdVMtenlENnZGWTdzU01TeURMbDNNZw?oc=5",
+   "published": "2026-12-28T00:15:57+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "East Africa",
+   "category": "Tourism"
+  },
+  {
+   "id": "a5d798236beb1d4b",
+   "title": "2026 in review: Africa at a crossroads. What lies ahead in 2027?",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/28/2026-in-review-africa-at-a-crossroads-what-lies-ahead-in-2027/",
+   "published": "2026-12-28T00:09:35+00:00",
+   "snippet": "Africa in 2026: Sovereignty, political transformations and shifting power dynamics",
+   "image": "http://images.euronews.com/articles/stories/09/99/82/52/640x360_cmsv2_fe8cddd7-4b06-5da0-9c50-4186b4398af8-9998252.jpg?1795011641",
+   "region": "Africa",
+   "category": "General"
+  },
+  {
+   "id": "6fe75d214001d22d",
+   "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+   "published": "2026-12-28T00:09:28+00:00",
+   "snippet": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+   "image": null,
+   "region": "World",
+   "category": "Politics"
+  },
+  {
+   "id": "57e57051ca9c1965",
+   "title": "Cybastion and Endeavor sign power MoU for African comms",
+   "source": "Developing Telecoms",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObzIwaGRwZHZmZXg4TUc4UlhDZWZkQWE5WFU5a2Q1UndaZjZiZ0tGcy15RlNxbWpHTjIydWxodXliZnlIcVF6RDRyTWpXM0Z3MDJGbXlmd0FtNm1MTzhPUEZoSl9qRHVYMmRlYk9IRkItLU9IWmoxeENrRDhTbUdNeWY3SjVLZVBNZjMxZGY3aE5OZGFYcHVKb0xSeVVSdmhYcDZwdzI1bnduN0VGVmlZMGtESjZIQ3hGOEh2RjdoOWpBaFZMeDAzeFBBbGtqUmprQ0dHdQ?oc=5",
+   "published": "2026-12-28T00:01:48+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
+  },
+  {
+   "id": "c4e00046ec76f826",
+   "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "published": "2026-12-28T00:00:00+00:00",
+   "snippet": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
+   "image": null,
+   "region": "World",
+   "category": "General"
+  },
+  {
+   "id": "9b5a25c28a9ed669",
+   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+   "published": "2026-12-27T23:30:10+00:00",
+   "snippet": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+   "image": null,
+   "region": "World",
+   "category": "Politics"
+  },
+  {
+   "id": "0f80d2c5c3828583",
+   "title": "South Africa: Cardinal protests at the 'war on children' in Christmas homily",
+   "source": "Independent Catholic News",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YeVJqd3M3MU5HUHg1WWlPak1wWFlyejh3d2hzYXFkLWNBdktWbnhnd3dDMXZZVXh2WEx6b2RNR3NTdUJ4RkJiRllQUnZlcllWRkVVOA?oc=5",
+   "published": "2026-12-27T23:26:05+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
+  },
+  {
+   "id": "95b052cb31f24041",
+   "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ3NTOEVEV0JrR05oeXR6Nm1NZzdqN2Q4MkhyUXhqSHpmQ2dmY1MtcXhsTGI5Z2RJaklraF9lTU43c3dtYjBvWXc5ZkU1NG91YS0yUmRRNDhiYjE1S0gyZUh6ampBTEQ3TWZ0cWF3endGdk9lVEhQQldaRlozWG8wM04wUHN4QnhpTzA1UEYyOGRqZnB4RVotRGp1REpHaG5CNHhzRWFIdnphNmVGMUE3ekpJZE9jcTFfQjNYd2EtVjNCbFJSamw2M0M5dw?oc=5",
+   "published": "2026-12-27T23:26:00+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
+  },
+  {
+   "id": "f0d017ed68a309c7",
+   "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+   "published": "2026-12-27T23:11:19+00:00",
+   "snippet": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
+   "image": null,
+   "region": "World",
+   "category": "Business"
+  },
+  {
+   "id": "1de027f043f80277",
+   "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+   "published": "2026-12-27T23:03:37+00:00",
+   "snippet": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
+   "image": null,
+   "region": "World",
+   "category": "Sports"
+  },
+  {
+   "id": "3a9edbc65ace8a94",
+   "title": "Clarence Munyai Tributes: South Africa Remembers the Sprinter Behind a 19.69 Record",
+   "source": "Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZVJTVW5KNlUxMEMtbzdUdy1scXdSMElPaWxNM0laeW9zSkF2b05IZ2RfVjNlb1BOX2hWT2VGbnZzSmpORXAxUlVMTGFseF94LTZ4VDlrajh5T2FQU3duQXQtQkdVbTZpaGFXV2ZpU1dlVkpHVENIb2EwMkMwOE12TmlSN045bVF5QWNqcEk5T0s0ZW5pcWtEYVpHUGhfVEs5Sk95RjlZZ3l4YnA0XzUydUtBYw?oc=5",
+   "published": "2026-12-27T22:47:27+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "Tech"
+  },
+  {
+   "id": "02c7f262c5117f38",
+   "title": "Kassanda, Mubende Artisanal Miners Petition Museveni Over Gold Trade Leaks, Seek Bank of Uganda Offtake Deal",
+   "source": "Watchdog Uganda",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcEJqR1ZPRWFzX1MxU1NmU1EzZjZxNTRpdFJJQk1qaklQQlFnd2lxa3JsVG9ucXIxaFhNbVQ1TTJRYzF2eXZtRXI2OERKc2syTmxmWnF6cmxVWjFBYVI1ZXpNYzdBZE91M19yS2tvN0s2cDFVQU1NS2VROHV0WV9kanY3M1JvVDhackxrN1UzSnU0YlRyU2h0VmhlM00tSFdNQXJpN3pRZ3F1Y2F4d2RfSlMtYkNYMnhHVVpDUHZwQVd5U0xFRk5ibnNjSDF1UDlaUmYtaFZNNGlvdE12UEN3aTBnSWk4MnQ0ZXZOT2p4eXZkOW9ETFE?oc=5",
+   "published": "2026-12-27T22:47:12+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Uganda",
+   "category": "Business"
+  },
+  {
+   "id": "4ba0435f9e332993",
+   "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+   "published": "2026-12-27T22:41:07+00:00",
+   "snippet": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+   "image": null,
+   "region": "World",
+   "category": "General"
+  },
+  {
+   "id": "d3e18333b12136bd",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "source": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T22:37:54+00:00",
+   "snippet": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+   "region": "World",
+   "category": "General"
+  },
+  {
+   "id": "1f68f8f3739f676d",
+   "title": "South Africa lead England by 63 after day two at Centurion",
+   "source": "DNE Africa",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nUVc2VTcwMzlSUzgxMXY0eEczZzdVUDZJYnI3alFhQ1ZKTnRFejVvcFZTTkJvVFNvMHdXSzBSQXJBT0M5WnNSTmFkZ1lVcmh1M0hlRGtrQjJPTU85cExpS0VsWUFOYXotWUpXTFZfZUdYUnJhbzY0a044LUlnUQ?oc=5",
+   "published": "2026-12-27T22:09:41+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
+  },
+  {
+   "id": "5aaa17f5223b4734",
+   "title": "Tanzania’s Young Africans beat Bweri 10-0 in CRDB Cup opener",
+   "source": "DNE Africa",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRm1ZeXFFdzZWclpuaFB2dUY2S0ppY25EQWpnd05ldkg5eHFXcC1maDhmZzZuWTNnVUo3OUY3MHJpVWpBaS0xNTIxXzdxVks1NzQzVmI1Ul9OVm1xWkdjcGhpZGNYaU04VnFXSw?oc=5",
+   "published": "2026-12-27T22:05:40+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "East Africa",
+   "category": "General"
+  },
+  {
+   "id": "74897bfd40f8df9c",
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "source": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T21:55:31+00:00",
+   "snippet": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "region": "Africa",
+   "category": "General"
+  },
+  {
+   "id": "4f168da2fbf1ca65",
+   "title": "Trump says he plans to ban US cash transfers to Somalia",
+   "source": "BBC Africa",
+   "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T21:44:15+00:00",
+   "snippet": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg",
+   "region": "East Africa",
+   "category": "Politics"
+  },
+  {
+   "id": "f1063b032a4e2072",
+   "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPanNuajFSX3JjSFhvZVNJWFhqUXdCekxrTG04cUlWS3NTVXVLTC1LbFQ1THAtVmxWMjJITWloMzkwTUUxLWY4QkhEeFdfWF9TaEpQM21IT0dSZFBrSjR5RlBNQkJpWHJNMElqbE5VZE9CUkNDQVczY0d4anlhR2pYUzdDeXpRSzE1cWFyZ0RINXMyS0NvV3BlQ042SF9Ic2tublg5U1pzUlQ2RjQ?oc=5",
+   "published": "2026-12-27T21:33:00+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
+  },
+  {
+   "id": "1c3da657018cf389",
+   "title": "Zitto Kabwe announces exit from active politics from January 2027",
+   "source": "The Citizen (Tanzania)",
+   "url": "https://www.thecitizen.co.tz/tanzania/news/national/zitto-kabwe-announces-exit-from-active-politics-from-january-2027-11262500",
+   "published": "2026-12-27T21:17:46+00:00",
+   "snippet": "In a statement issued on Sunday, December 27, 2026, from Kigoma, Mr Kabwe said he had made the...",
+   "image": "https://www.thecitizen.co.tz/resource/image/11262502/landscape_ratio16x9/1600/900/85edc2bb972df62f263ccd74a97d3ec3/053E49CA0EDA428815F90EC9F4D63EAE/zitto-pic.jpg",
+   "region": "East Africa",
+   "category": "General"
+  },
   {
    "id": "99390fd4d85b1ff2",
    "title": "Serbia's student-led movement declares victory in presidential election",
@@ -30,6 +338,17 @@
    "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
    "published": "2026-12-27T20:50:19+00:00",
    "snippet": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+   "image": null,
+   "region": "World",
+   "category": "Politics"
+  },
+  {
+   "id": "119dd730f2be1d1d",
+   "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+   "published": "2026-12-27T20:50:19+00:00",
+   "snippet": "Sunday's victory cements gains by Student List movement, which won a parliamentary majority in October elections.",
    "image": null,
    "region": "World",
    "category": "Politics"
@@ -68,17 +387,6 @@
    "category": "General"
   },
   {
-   "id": "f1063b032a4e2072",
-   "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPanNuajFSX3JjSFhvZVNJWFhqUXdCekxrTG04cUlWS3NTVXVLTC1LbFQ1THAtVmxWMjJITWloMzkwTUUxLWY4QkhEeFdfWF9TaEpQM21IT0dSZFBrSjR5RlBNQkJpWHJNMElqbE5VZE9CUkNDQVczY0d4anlhR2pYUzdDeXpRSzE1cWFyZ0RINXMyS0NvV3BlQ042SF9Ic2tublg5U1pzUlQ2RjQ?oc=5",
-   "published": "2026-12-27T19:56:00+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Africa",
-   "category": "General"
-  },
-  {
    "id": "d40893c6db99423e",
    "title": "Can Iraq’s PM bring armed factions under government control?",
    "source": "Al Jazeera",
@@ -88,17 +396,6 @@
    "image": null,
    "region": "World",
    "category": "Politics"
-  },
-  {
-   "id": "95b052cb31f24041",
-   "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ3NTOEVEV0JrR05oeXR6Nm1NZzdqN2Q4MkhyUXhqSHpmQ2dmY1MtcXhsTGI5Z2RJaklraF9lTU43c3dtYjBvWXc5ZkU1NG91YS0yUmRRNDhiYjE1S0gyZUh6ampBTEQ3TWZ0cWF3endGdk9lVEhQQldaRlozWG8wM04wUHN4QnhpTzA1UEYyOGRqZnB4RVotRGp1REpHaG5CNHhzRWFIdnphNmVGMUE3ekpJZE9jcTFfQjNYd2EtVjNCbFJSamw2M0M5dw?oc=5",
-   "published": "2026-12-27T19:43:00+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Africa",
-   "category": "General"
   },
   {
    "id": "453ef49b5cc45c77",
@@ -222,6 +519,17 @@
    "category": "Politics"
   },
   {
+   "id": "05fab2361dd66a9b",
+   "title": "MARKETING UGANDA: Why UTB is engaging more global celebrities, influencers",
+   "source": "NTV Uganda",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWhvTmhSUkJ4cnNNaUh0M3pxV0ZqMWFPV2UzQXBCb0pldzQ3cWhBdHdwUDRuVUU5QWhBcDBVV0x2dkZzNU1kU2RUUVZWSUZlWDljZWs1dFBtX1RhbXpTLWFuY0picDVxc0NHSDloZnBUdDhObVFzOUZkX3lQVkNxSHVrcS1KbzRLTURNNW5TTUtaeHBtQ0c2SU05QQ?oc=5",
+   "published": "2026-12-27T18:53:20+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Uganda",
+   "category": "Business"
+  },
+  {
    "id": "81f2a668d1e97965",
    "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
    "source": "Al Jazeera",
@@ -236,33 +544,33 @@
    "id": "27e94a936f0bc27d",
    "title": "Police recover five bodies after Boxing Day drownings in Masaka",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/police-recover-five-bodies-after-boxing-day-drownings-in-masaka-11262460",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUpGWEtSVTI2SjdxZ1RuREtTU1I3Z2lyUE5RODM3S0d6MzExZ2QtZ3ZJaVlGQ0tuRk82bDNaNDRDdkhEb3BfM2YzcEx0Tk12TTZQY1l4Wi1ta29HWGtPbHpOd0JCMUpoNjBTM2s2VlhJZ3hWcTZWUUJoX1k1MDY5MWJ5YVdTbWhlaEJUVWdEb1lsVXFlV1ZxTWpIUEx0NTZNY1J3UElSUUkxclZPX3Q3UW1veU4zX3NqVkw0?oc=5",
    "published": "2026-12-27T18:43:24+00:00",
-   "snippet": "A Boxing Day celebration turned tragic in the Masaka region after five revelers drowned at...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11262464/ea8a4d87f7481fa083e36695813b4614/latest16pix-data.jpg",
    "region": "Uganda",
    "category": "Sports"
   },
   {
-   "id": "4fc03cdb30208e1f",
-   "title": "South Africa joins calls against military action in Cuba as tensions with US escalate",
-   "source": "Daily Maverick",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEk4NXE2VWRlVDQxb2xuZ0YtbXk5VHRfTndIdkFUMjdZNHhmeW9FMmdQeHJORUJEeHlOMWZieEowM2VPcjljNk1LZE44bHBtWm95S2J5U3dlUWtUVUxCMU1CeGo0YnBvblo1UF82Z0JURjlDQThTcXFyVFJ3YzFOOVRJU3lQYjJHbEludU42dzJiLUJmdTNielRPSHdnMzVPVVVIY1NpSEVQa0Zj?oc=5",
-   "published": "2026-12-27T18:32:22+00:00",
+   "id": "f4373076804a062d",
+   "title": "AFFIRMATIVE ACTION: Long journey of women in Uganda’s political leadership",
+   "source": "NTV Uganda",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmVDcGIyUEdiODdQOXFwMlYwUlpNNmo0NDA0LXkwa3ZqR2dLT3dyTUtEY3h3a1lnRVhycTNOUDVfYV83MENGOGtRUlVsY0NsUHlta3d4Z3VvU0JKdDlJeUVfT1JhWE95WnN5TEViLXpDVXdDdVpjV2VoakNEWTZRSWtWWnNqOVB5ZF9UNjh3VG5BdkV6d2FUTndadw?oc=5",
+   "published": "2026-12-27T18:36:18+00:00",
    "snippet": "",
    "image": null,
-   "region": "Africa",
+   "region": "Uganda",
    "category": "General"
   },
   {
-   "id": "d3e18333b12136bd",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "source": "BBC World",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T18:18:37+00:00",
-   "snippet": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-   "region": "World",
+   "id": "e7394b8e57a0c20a",
+   "title": "Gus Atkinson 75 gives England edge in see-sawing contest",
+   "source": "Cricinfo",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdVAtRV9XaHEzUDZWZXRkblJnbktvYW9QNTBiYkE3U1Y2WXM1TVpWeWk2SHBqbVFMd3hYQWVFVVR1S3JtNGExMmlWTDZpQVBsOTcxYjJFeG5xQzA5VmttcTh2eE9TdmtvUFRGbWtlX24xRF9uOTZsSnVwZmJ3MVVaTmJEOGVUT290YUg1XzhKam5sYXNvN1R5b182Y1p2cElWOXlGdnZ1VWFiYVo2RGxuRFUteEtaVFZVMG9zd0tDZFBoWUU?oc=5",
+   "published": "2026-12-27T18:19:05+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
    "category": "General"
   },
   {
@@ -280,9 +588,9 @@
    "id": "8853bf000afc7045",
    "title": "Ukasha, Ringo extend boxing supremacy",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/sports/boxing/ukasha-ringo-extend-boxing-supremacy-11262404",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazFrbDhfYUUxRjEySXBjZnpVeGVCSldTeUwwNXFOX1pBTXllcDNVaExGVzJYcW5selVqZmY5aXg4d2NPRDNSV01DNkg2WWdsVUdrenUwZnVqNno3dGxCeXlIeGFGd3Y3c3EtdlJ1OVM0VmFPOExweDBCMnlWcGUzLXZnMDFPckVQQjhMM3dZdFU5dWhaVVVZ?oc=5",
    "published": "2026-12-27T18:05:53+00:00",
-   "snippet": "Ukasha remained remarkably composed, gradually asserting his authority through superior ring...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11262412/landscape_ratio16x9/1600/900/9fed1094d7d6c5c7f234d89184bcb1b8/A1EC883EBB989FF9CC7A30964EAAFF31/ukasha-pic.jpg",
    "region": "Uganda",
    "category": "Sports"
@@ -297,6 +605,17 @@
    "image": null,
    "region": "East Africa",
    "category": "Politics"
+  },
+  {
+   "id": "4fc03cdb30208e1f",
+   "title": "South Africa joins calls against military action in Cuba as tensions with US escalate",
+   "source": "Daily Maverick",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEk4NXE2VWRlVDQxb2xuZ0YtbXk5VHRfTndIdkFUMjdZNHhmeW9FMmdQeHJORUJEeHlOMWZieEowM2VPcjljNk1LZE44bHBtWm95S2J5U3dlUWtUVUxCMU1CeGo0YnBvblo1UF82Z0JURjlDQThTcXFyVFJ3YzFOOVRJU3lQYjJHbEludU42dzJiLUJmdTNielRPSHdnMzVPVVVIY1NpSEVQa0Zj?oc=5",
+   "published": "2026-12-27T18:03:29+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
   },
   {
    "id": "bcf4d00bbaa64797",
@@ -324,9 +643,9 @@
    "id": "1bf7e418ea1ea748",
    "title": "Busoga cassava farmers reject Dei BioPharma’s low factory buying price",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/busoga-cassava-farmers-reject-dei-biopharma-s-low-factory-buying-price-11262420",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdTczQ1NUX3NYS2J0c2U0X2lqeTZJOUtLT3B1Z0hFNjB1WkpTODEzRmJMWng3TmtsMUsxMU9ZUm4wTEl2X0Ffdm8xdE44U1dETlUxb1BMRlJyZlgzYW5MUzQtREp2UnVuekI2dkZiSUoxcnlrdVM5VFpwd3NRR1lJZWpmZGZoUzBCR3B4ejBlZi00VU8ycHVDRFBlcFpJTUFjUlV4Tm1Ibk9UeW9aT3Rwek9DV0Z1TTEwa1FhZGE3Nk1OX09t?oc=5",
    "published": "2026-12-27T17:58:54+00:00",
-   "snippet": "Dei BioPharma’s Shs185 billion starch plant in Kamuli is running below capacity as Busoga...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11258382/landscape_ratio16x9/1600/900/25fa1876b3745564bf8c372b9181f7f4/C4AF4BA45DA8D04D7E10C20EBF68AB48/latest28pix.jpg",
    "region": "Uganda",
    "category": "Business"
@@ -412,12 +731,12 @@
    "id": "3439ef6f4907b3ba",
    "title": "Kickboxer Mbata beats Kenyan Auma",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/sports/boxing/kickboxer-mbata-beats-kenyanauma-11262390",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlA1UEJYSVIxRGU3T0RVR25KdlY4WGZMdnR6SUZKNGRQUzQ1OGRkcGV1VHVBOW9vTXd1NkVzWWpuTFBiM1FVdnhLcFpoMUpZV2ppUWV4NTI0MHB5WmI0NEF5Qm16Yk9iWmdaZ1FHaThIM21pUHNnYk5nNFRhZXF2ampWZTd6ZjI5eGR5bTExMXcxQQ?oc=5",
    "published": "2026-12-27T17:29:05+00:00",
-   "snippet": "Shakey Mubiru, the matchmaker, noted that Mbata’s AFSO belt win is a big win for kickboxing in...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11262396/landscape_ratio16x9/1600/900/6ce51c3a417d424723768cbecb291205/2143753035CDEAFF0FAD405EDF3EF9B9/ausi.jpg",
    "region": "East Africa",
-   "category": "Sports"
+   "category": "General"
   },
   {
    "id": "f9243c4df7d118f8",
@@ -475,6 +794,17 @@
    "category": "General"
   },
   {
+   "id": "522d8e09348dab90",
+   "title": "England in South Africa: Gus Atkinson proves himself a true all-rounder - Jonathan Agnew",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMXR3VUVKcUxDck0tNy0tQjc5bTAxc1hFVmNnc2gzOGVqalVfUjlQWFh1Z1NlRkx1Y25KMUVfVXFSTmtNdE9FT1czUWtOckE1YmV2aTd0dGExTml2RmVoSVRvc3JQZk0?oc=5",
+   "published": "2026-12-27T16:40:12+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
+  },
+  {
    "id": "3c6cc8f486e97793",
    "title": "At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
    "source": "Africanews",
@@ -500,9 +830,9 @@
    "id": "034f3364717ecbdb",
    "title": "Joy Mukaira, matriarch and co-builder of Bushenyi’s education empire, dies",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/joy-mukaira-matriarch-and-co-builder-of-bushenyi-s-education-empire-dies-11262354",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWIzN0xJcF91aTRBUEMtaHVhYmxqWU1PbjNBcXdIcWZpeHpDYkVHWEVPd3lIUVVZWHNPVU5ZUndNYWVtUzV0VlVkdVVGalFTbFNBUWU0LXJOUnVTRW56TTdRV0lxaDNpcTVpQk5EazhKS0ZiNkZjNkpTLVlQdVpIQkNaZXhoWktkQnJ3dGlOdVNyS0tPU25TX1NmNmYwd216eVdwTlZxTS1OMGFKdW9PWFFCelplV2hYemhZZ1ZSWnJfYm15Wk9r?oc=5",
    "published": "2026-12-27T16:35:58+00:00",
-   "snippet": "Bushenyi District is in mourning following the death of Joy Kemeeri Mukaira Nyamwire, 83, the...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11262356/3abcf13bc50de60daf8c2839acbb6386/latest13pix-data.jpg",
    "region": "Uganda",
    "category": "General"
@@ -550,17 +880,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
    "region": "World",
    "category": "Politics"
-  },
-  {
-   "id": "e7394b8e57a0c20a",
-   "title": "Gus Atkinson 75 gives England edge in see-sawing contest",
-   "source": "Cricinfo",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdVAtRV9XaHEzUDZWZXRkblJnbktvYW9QNTBiYkE3U1Y2WXM1TVpWeWk2SHBqbVFMd3hYQWVFVVR1S3JtNGExMmlWTDZpQVBsOTcxYjJFeG5xQzA5VmttcTh2eE9TdmtvUFRGbWtlX24xRF9uOTZsSnVwZmJ3MVVaTmJEOGVUT290YUg1XzhKam5sYXNvN1R5b182Y1p2cElWOXlGdnZ1VWFiYVo2RGxuRFUteEtaVFZVMG9zd0tDZFBoWUU?oc=5",
-   "published": "2026-12-27T16:24:21+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Africa",
-   "category": "General"
   },
   {
    "id": "8d04143eefabb9c9",
@@ -684,13 +1003,13 @@
    "category": "General"
   },
   {
-   "id": "74897bfd40f8df9c",
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "source": "BBC World",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T15:37:15+00:00",
-   "snippet": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "id": "b6741d7e6c42ad98",
+   "title": "South Africa vs England | Second Test Day Two Highlights",
+   "source": "Sky Sports",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSUFCWElHRWNBRDZnYkdoR1ZmSndmaURYakZNb25NUm9HdXY2b3dLd2ltdjlKcUhZQmNWSnlEam1KLXZyY0JwMFJwN09wM3ZKYVVXVXJHSWlTT1RQNENVbTE0WWZwUm5MWFZOQnl4MktYQUxZMUw3cG1hZ2xHakNHV1gxakxZQWU2Qk9ocE5KYkVudmZOLTU3dnhfcXV1NmdNeXlkT25R?oc=5",
+   "published": "2026-12-27T15:46:03+00:00",
+   "snippet": "",
+   "image": null,
    "region": "Africa",
    "category": "General"
   },
@@ -698,9 +1017,9 @@
    "id": "10c524894697c556",
    "title": "Historic Luweero mosque linked to Idi Amin revived after 47 years",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/historic-luweero-mosque-linked-to-idi-amin-revived-after-47-years-11262252",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0lZZUZKWk5udGZHRlBqS3VHbFdvdXlteGpETF9Ecm96dy1Uam9aVXl4OTdzLWtOZ0RmdXI3UzU1RXg1RFFaOVpibkVlWUdFcnhrZDc5S2VTR0h0WGN0d3NkYlJENU14aC0tc3hxRXpFRVB5cFJQOHBBVjBHcERxaGZCVDRpNWtGaXRFSUdQT2xXQzJ5OFNLRGptODVYSFE3YnFlNmZlVGJmUWRabmU2RXZsS3hHVkhLNEg3R3F3?oc=5",
    "published": "2026-12-27T15:34:41+00:00",
-   "snippet": "After nearly five decades of stalled works following Idi Amin’s overthrow, a century-old Bombo...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11262290/4bf5791c8173ed271ba70a6a8d4e4180/latest11pix-data.jpg",
    "region": "Uganda",
    "category": "General"
@@ -929,9 +1248,9 @@
    "id": "2df7aef3494440fb",
    "title": "Police arrest Lira pastor over assault, threats, close church immediately",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/police-arrest-lira-pastor-over-assault-threats-close-church-immediately-11262230",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY3dGdHIzWHZYaXdMempMX0tCYlc5M2lqSmljTlRxdGRBaTIxR29ia2gtV25WNEFCd1JnSkw0NUk4Y3JfZFVvSXFJX0QzaFNLM0xsR2hWTmZUUHBxU2lyU3N1ODZsaXBLMkExUHhHd1pRUUVmd09vT0I0cUI1YnhHSUpTNUtoSXNOWGhpQXJOTnl2N3NqRkpXWU9aVGM2RjU4bTJLcmdURHRFazYwWTB6Rm1VRFd2SDIyNy1kbk80b0ZCTFFFMGc?oc=5",
    "published": "2026-12-27T14:21:25+00:00",
-   "snippet": "Police in Lira City have arrested Pastor Isaiah Gaetano Mbita of Healing Prophecy Church...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11262236/95978f6e6145cbf51e8c76e587342e27/latest10pix-data.jpg",
    "region": "Uganda",
    "category": "General"
@@ -1149,9 +1468,9 @@
    "id": "1d116650c489f6cc",
    "title": "Villa president Mandela warns against decampaigning Afcon",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/sports/soccer/villa-president-mandela-warns-against-decampaigning-afcon-11262148",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWURkbU00Q29admJPT0FOelM5SE9wU2x2SGc3aVhqVURJbGczeGZRcEwxX21pU2lwVlZBMFhYcGZnajBZa2JsdXRYeXU1UGhjaUhlQXRObUFnUHI3a0J1U3hhOVR5RUQyc1dLRW1uTllQZ1l2UzQwczhzdTFhMVNHV3gwbzRHcF82eDU4XzkteldQeW9jU3Nyb1BMMVpjbHFNX0NvU1NSaUFvUzBtd0k3cU5INA?oc=5",
    "published": "2026-12-27T13:02:26+00:00",
-   "snippet": "Mandela says that the countries from where they are hurling insults at their own country, were...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11262146/landscape_ratio16x9/1600/900/591923f5bd8a2c87b6ac79db82b8cf24/6ADA3420381D0AE6DC7C33F6F6D060AB/mandela.jpg",
    "region": "Africa",
    "category": "Politics"
@@ -1166,6 +1485,28 @@
    "image": null,
    "region": "World",
    "category": "Sports"
+  },
+  {
+   "id": "882a06caba3bf691",
+   "title": "Christmas was largely peaceful in Kampala, say Police",
+   "source": "NewVision.co.ug",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmxReUE0d3lKaVZSYjQwTzFoTDJHTFFOZXFzcF9HWExfVUl0WmdfQmZRWU1CX0RNcWdib1JvdHdidUxjTGlWVTdvZjRXcHJWOEhaS3B3TkZhUVRlczNPcmltQll5dDBfZnowbGU4dE1OUkQtN3MzdlRnbmVNaEJJZXUxMU5WMnpVa3cyX3d6MDUxZTZmT0owRHZJaDcxTkdWYXZTMXEwMA?oc=5",
+   "published": "2026-12-27T13:00:05+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Uganda",
+   "category": "General"
+  },
+  {
+   "id": "aba9c29b69f0f8d4",
+   "title": "Ent. & Lifestyle: Online Church: @Our Lady of Africa Church",
+   "source": "NewVision.co.ug",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVBsQUJPRVFoOVZDWk9MZm9hNHJ6OHNrd2xRM0lQTUd5aURaN1EtaWFzTUl0UVc5RXBFOXlkRHIyRmEzSjRFNE9aMFZjTVFOcWhDeUFYckI2Z29qcXh4Wm9GYlBkd09wcV8ydEtfbWdSUjV3UWZRajlKSEtLZmRpNHRKNXpRV1l2ZVhEeGFfQUtVZkZ1RzNhM3JoWF9vOGxDTDgtd0FTclZlZThOQmpmWUlkUQ?oc=5",
+   "published": "2026-12-27T13:00:05+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Africa",
+   "category": "General"
   },
   {
    "id": "944f6b653c26ee5c",
@@ -1204,12 +1545,12 @@
    "id": "9680bbde413888e9",
    "title": "Kamara dares Gen Muhoozi to quit army before 2031 race",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/kamara-dares-gen-muhoozi-to-quit-army-before-2031-race-11262066",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR28xclI1OHAtT2RhQ2pTakM0SkYtZlVrSGlfYVpPT3EzRXA0d2lmelZ1MnlLUW1rUEFOeHBnWXRWekFnR3ZvYmJYa3lmUGhNeHhsNzNJTm9keWlicEVQNm5tRVBCVVN6MGpzXzdYMjVoYkFndVUwSjN6c1ZFbWJ4TExvUGJTZXZ0bGptNUZWcGtIaHJhR25CNXc3akp1VG1kdnJlZVFRalVlYUZTeHhV?oc=5",
    "published": "2026-12-27T12:50:21+00:00",
-   "snippet": "PFF Vice President Dr Nicholas Kamara tells Gen Muhoozi Kainerugaba to retire from the military...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11262080/328f1dd4074432f1f43ffae05f163dcc/latest09pix-data.jpg",
    "region": "Uganda",
-   "category": "Politics"
+   "category": "General"
   },
   {
    "id": "a80cc2ced7d82410",
@@ -1237,12 +1578,12 @@
    "id": "dc045804c6772beb",
    "title": "Okello signing complicates Uganda’s regional title bid",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/sports/other-sport/okello-signing-complicates-uganda-s-regional-title-bid-11262100",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkN2U04waHRuYW9WdjQ5QzhfdXBmckFVaW9xYl9oTm9INDNBOXFrN1RJNkxJVDNvZkZCY0Y0LTFZcUk0SGZLUFVlUGdyZVZhbHNEUGxiV0Zfa3dSQk83VDRXaWt3MTNxRHJYVHNMNENTQ0dETDY0c0tFMm5JeVpiWXZsSllJZUJtRF9obmdsZHpzcW9uYWRXeU12U0xmOGhDTi1peU1GTVJNb3pCQmVqZTZicU5wZw?oc=5",
    "published": "2026-12-27T12:36:40+00:00",
-   "snippet": "During three seasons in the South Korean V-League, Okello accumulated 1,810 points in 82...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11262110/landscape_ratio16x9/1600/900/c52734cabffbadfaab9f90ff180ad34e/E6C0D7DA088762DB8F16E229E9219C1E/volleyball01pix.jpg",
    "region": "Uganda",
-   "category": "Sports"
+   "category": "General"
   },
   {
    "id": "cf7906dfa359c010",
@@ -1259,9 +1600,9 @@
    "id": "752d224217bf0aaf",
    "title": "Title race at halfway mark remains a crown of thorns",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/sports/soccer/title-race-at-halfway-mark-remains-a-crown-of-thorns-11262094",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2VFQ1ktc25SQTI5MzBjOXVfLU5zYlI4dTQ0UUtGOTB0NFFmSFdFckRQc1dqMHlIRmlYZlRqd0pjZHgxeG5lcWc3QmJUU25vSkQxYW5VYUhnMVNSeUJEOEZYcmFyaU1URllqZ1BIWUJMZXA3a0JiaEREdU9hRW5wcUdrYnhOWHZxT3FyelN6R2poY1dmeWZiUGs0VDRZYy15a1dhNDJTWlBNR3Vn?oc=5",
    "published": "2026-12-27T12:27:35+00:00",
-   "snippet": "Tomorrow’s encounter between second-placed Nec and Vipers at MTN Omondi Stadium-Lugogo is...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11262108/landscape_ratio16x9/1600/900/99be324932bf2d1e5b3f26e648a5693c/2276E13FFC778BEE38310585ABA27C88/upl-pic.jpg",
    "region": "Uganda",
    "category": "General"
@@ -1322,6 +1663,17 @@
    "category": "General"
   },
   {
+   "id": "21a911aafd870049",
+   "title": "Uganda needs serious reconciliation, says Katikkiro Ma",
+   "source": "NewVision.co.ug",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTUo5OHByUW9tbV9seE1GN1hITGdOWDdEY2JyTzFzNTZMczQ3OXNCZHlnRFJ6Q1VZZHhGOUNGVy1iVEt6eTNTbE9pRjJSZWxMR1pueXpJaDNyc2NmMmx0TWpzdUhwS2pzQWUwV0hYNXRJZG5SVFdlZ25iZjVZQ0p2SlViNmVwUUF2QTVnLWxhSF9oVVBuREU4T296a05pMFRBZ1FVbjhHdw?oc=5",
+   "published": "2026-12-27T12:00:05+00:00",
+   "snippet": "",
+   "image": null,
+   "region": "Uganda",
+   "category": "General"
+  },
+  {
    "id": "77cbffbc4d77e905",
    "title": "10 African countries with the highest fuel prices at the end of 2026 compared to the beginning of the year",
    "source": "Business Insider Africa",
@@ -1358,9 +1710,9 @@
    "id": "0509ff05b85f61ab",
    "title": "13 dead, three missing after violent Christmas weekend",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/13-dead-three-missing-after-violent-christmas-weekend-11262020",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUtnVUNmX1V2ZVFpQS1ybm9CbDQtNzB4Wmt3c0pQWGQ3ME9WWTREUU51SlJZaFFsWFlrdEFSX0xrVDRCYUNBZVBZVG5fRWdtWTlWV1hRNzR2bWtWaU5lM0Y1Wm1JeEJqc0xWdHlQVndiZHJoWHpfbkFBS1VyYVcyNF9vWU41ZC1OMEdRMjV2UFlUODB4dl9XbHUtbjVlWEZ3eWpuc0U3cllfRVZ4aHc?oc=5",
    "published": "2026-12-27T11:48:24+00:00",
-   "snippet": "A wave of violent attacks, arson, road crashes, and drownings killed at least 13 people and...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11262040/9dd39a3d95931d6f53ca619f4d8b989b/latest08pix-data.jpg",
    "region": "Uganda",
    "category": "General"
@@ -1402,12 +1754,12 @@
    "id": "86c5125fc531ae6f",
    "title": "Lubenge wetland bears scars of industrial pollution",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/lubenge-wetland-bears-scars-of-industrial-pollution-11261980",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHAwWFl2ZVNobUNISWU2QUFBZDdFdWxBUlBoM05wV05UNTUzMkRZQWFWaWxjUktvRTlkZkVOWGtCSVhfdTI1U2lBaURBT0xjcGN2T0dPVEpUb0lBQUkxa0cwQkp2Rm1mWmY1Y2dqZG9ac1RzZXVLMV9SdHJEU0t5R3paSDlDcXVxVXJ0NDdHTVVaM3BUTFIwTGY0VXl5VDVBSnNOZ1RlQWhCdms?oc=5",
    "published": "2026-12-27T11:37:47+00:00",
-   "snippet": "Residents have also raised concerns about possible health risks associated with exposure to the...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11262010/c1eef974d046e60b90ead452b6bf0fd0/latest07pix-data.jpg",
    "region": "Uganda",
-   "category": "Health"
+   "category": "General"
   },
   {
    "id": "0759a1f7bfd780b4",
@@ -1479,9 +1831,9 @@
    "id": "c2bfe831338c990a",
    "title": "Pool: A golden year for players, a difficult one for the association",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/sports/other-sport/pool-a-golden-year-for-players-a-difficult-one-for-the-association-11261988",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVXBnYUo2T09EOXZETUo2SEVqclNfamRhc29ZcC1hREVNMVVjTFhwN21CS0FWbkpKelZmM0pzTHJzbXdPNXhRenB6S1liRWs2NDlJUVZGYW5GVUF0eFBVQ2QtWTNRMlRGU1hzNGNMTElQeGt6anFheGNNcVhKX1BrY01uVzU0VW1Zd0NLSlc3R3BpeXlXeDJYODlNTnp1Qi03b1V3RXJ0WXcyeEZ5WmpvY0RqeTFYbUxZRl9ENVZHb09IejZtSGc?oc=5",
    "published": "2026-12-27T11:23:54+00:00",
-   "snippet": "While the players enjoyed a golden year abroad, the Pool Association of Uganda (PAU) endured a...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11261992/landscape_ratio16x9/1600/900/8b6c1316b991619c3838651abdab7613/F52EDDFA50B5C44AEBF232686FBA249F/pool01pix.jpg",
    "region": "Uganda",
    "category": "General"
@@ -1501,12 +1853,12 @@
    "id": "1bb6a754b8e829f6",
    "title": "Police impound 36 motorcycles in Busoga during national cleaning exercise",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/police-impound-36-motorcycles-in-busoga-during-national-cleaning-exercise-11261850",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdllZX0tKUDNCakl0dk9LRmFKUTBPNS1IRkZIN0tiaVNCVU44TXY5b0t0LTZmaDhpX0haUDFLUGpmWlhZZGJneVk3aWdMMWpXemo3Z3AyVkQ0cm1CWF92UTdZZzdMa2FVVFJjOXNqUmxobEZSRUhXRlBXMU56OURCTnlqT2F2UURValZha05vVW5NV0txN2UwTEp0eFNHMXdxeWs4YVpNazE5WjV3ZElaWEQxcno5SHE0d1hidG4tTGI4cWRUTk9YYg?oc=5",
    "published": "2026-12-27T11:15:10+00:00",
-   "snippet": "Boxing Day travel across parts of Busoga turned into a frustrating wait after security...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11261958/1659540f62ea76572b8ffa7a67f39c5a/latest04pix-data.jpg",
    "region": "Uganda",
-   "category": "Sports"
+   "category": "General"
   },
   {
    "id": "3c00cf048b279666",
@@ -1586,17 +1938,6 @@
    "category": "General"
   },
   {
-   "id": "b6741d7e6c42ad98",
-   "title": "South Africa vs England | Second Test Day Two morning Highlights",
-   "source": "Sky Sports",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVlrc3ZvdmRGb3YtN3AwdzNkN1FJLTdLU3I2SGQ4ajNYVHVfbVl1LURBaTZ5OW5CU0ZHUzhhS3BwSnVrNDlXcm53N05xeFUwenkwVHZKdFp2RjNtY0FXVlo5RmExX0hhckdJUUM0V1pJRXp2Q2NmSFp6bkVRYi1JSC1VRDlpSURKRTR5ZVRiRDljZ0xaZi1HWWY2ZHhPdi1zRm1zOURPZWMwRWRyUWc?oc=5",
-   "published": "2026-12-27T10:35:52+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Africa",
-   "category": "General"
-  },
-  {
    "id": "4cd05f92cf0be78d",
    "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
    "source": "Al Jazeera",
@@ -1611,12 +1952,12 @@
    "id": "112f386bb71b1c7c",
    "title": "Bahati urges Ugandans to prepare for peaceful 2031 leadership transition",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/bahati-urges-ugandans-to-prepare-for-peaceful-2031-leadership-transition-11261880",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObDRrNmRDbHF4ejdYWk1EQjFvZ0x6bmZ0czQ3eEp1WDBFaXNQQjl1NXBicHhLa091Rzg2R3J1emVlRWRkVDNMMnpJMzVxOUJVdm1VNk5FemRYVkVweDdqSHN0OFBkaWZsUmVLUHFLRU8xU01LcjRfQWZrSXg1ZGlvRFRzTFlUWXFucVd4Q1dvUTBFRnRIOG1iVVItRlpkR2lYYWNtS2RhbVd1NTZOOGU5S01ZSDJueTVfTU1xOFNXY0ZlWUdMTzNn?oc=5",
    "published": "2026-12-27T10:26:54+00:00",
-   "snippet": "State Minister David Bahati says the ruling NRM will soon launch a nationwide campaign to...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11023268/landscape_ratio16x9/1600/900/89d5c058cc69fc47fe1388a5483a722e/BD3374D0DDE57AE87C89E7DA83A91CD7/home02pix.png",
    "region": "Uganda",
-   "category": "Politics"
+   "category": "General"
   },
   {
    "id": "2024466d6a04ba22",
@@ -1655,9 +1996,9 @@
    "id": "4093792ce09643fa",
    "title": "Border health teams hold the line against spreading Ebola threat",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/border-health-teams-hold-the-line-against-spreading-ebola-threat-11261852",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFJwQlNrckNaOXNSXzhnRXhQTjhBMjF4a1VqN2hVMWpZNWFkcU1faVAxc3VYbXlwOV9DY1J4OXFEODlvRzNuU3pKR0JDcnBnQ1I0akxXd3ViZnRaMGFzZ25PbEo1V3Q4Mk5kUUFYbmpGODRnT2Z6TjlaLXBSZjRJQW5vV3A1UUhYaW4wN3oxbGxMbmMxbVdFU05aTXJhdkhfaFFRU0pCVFAtaVN2cWJDdHpwVFNpeWphQWZGVA?oc=5",
    "published": "2026-12-27T09:44:09+00:00",
-   "snippet": "As Ebola continues to ravage the eastern DR Congo, Uganda's border districts are locked in a...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11261864/5e48097b308fa139353493c81cfa77d9/latest05pix-data.jpg",
    "region": "Uganda",
    "category": "Health"
@@ -1760,17 +2101,6 @@
    "image": null,
    "region": "World",
    "category": "Tourism"
-  },
-  {
-   "id": "21a911aafd870049",
-   "title": "Uganda needs serious reconciliation, says Katikkiro Ma",
-   "source": "NewVision.co.ug",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTUo5OHByUW9tbV9seE1GN1hITGdOWDdEY2JyTzFzNTZMczQ3OXNCZHlnRFJ6Q1VZZHhGOUNGVy1iVEt6eTNTbE9pRjJSZWxMR1pueXpJaDNyc2NmMmx0TWpzdUhwS2pzQWUwV0hYNXRJZG5SVFdlZ25iZjVZQ0p2SlViNmVwUUF2QTVnLWxhSF9oVVBuREU4T296a05pMFRBZ1FVbjhHdw?oc=5",
-   "published": "2026-12-27T09:00:05+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Uganda",
-   "category": "General"
   },
   {
    "id": "88e51a442cba809b",
@@ -1993,17 +2323,6 @@
    "category": "Politics"
   },
   {
-   "id": "882a06caba3bf691",
-   "title": "Christmas was largely peaceful in Kampala, say Police",
-   "source": "NewVision.co.ug",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmxReUE0d3lKaVZSYjQwTzFoTDJHTFFOZXFzcF9HWExfVUl0WmdfQmZRWU1CX0RNcWdib1JvdHdidUxjTGlWVTdvZjRXcHJWOEhaS3B3TkZhUVRlczNPcmltQll5dDBfZnowbGU4dE1OUkQtN3MzdlRnbmVNaEJJZXUxMU5WMnpVa3cyX3d6MDUxZTZmT0owRHZJaDcxTkdWYXZTMXEwMA?oc=5",
-   "published": "2026-12-27T08:00:05+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Uganda",
-   "category": "General"
-  },
-  {
    "id": "f76dda2e3bfbc1bf",
    "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
    "source": "BBC World",
@@ -2216,9 +2535,9 @@
    "id": "8fed849447ef5aa8",
    "title": "Government begins mapping protected wetlands in Buliisa",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/government-begins-mapping-protected-wetlands-in-buliisa-11261786",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXZEeG15Z2U5dHZfN3ozLWFVZlhra1RBaTB4VnFJeER6dHBUZzJNQzVDcWVsMnM5RVROZXREZW9oNktMT242ZjRmTWYwRW9kZVpXakVwVzBPVlBVM19iVk55ODlkcndYRTF3NW94Y2d1TFRSTy1rLVR1OWFMekRRV2xoU09zb0xNUEExSmw4YWJ3a0ZtY3NFMTNrU2hoOG9ENV9sVUJVTFdVVzlfNEVXZg?oc=5",
    "published": "2026-12-27T06:30:42+00:00",
-   "snippet": "The mapping and demarcation exercise is intended to establish the boundaries of protected...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/7002604/landscape_ratio16x9/1600/900/3a6916b6a9badaab73e1f318c699f8db/295C3ED243D306B3125E4AA101C149F1/news005-pix.jpg",
    "region": "Uganda",
    "category": "Politics"
@@ -2458,9 +2777,9 @@
    "id": "8b1ded21cd8ce250",
    "title": "Six artists push Uganda's theatre boundaries through Research Lab",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/lifestyle/theatre-cinema/six-artists-push-uganda-s-theatre-boundaries-through-research-lab-11259518",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd1BaV2E1VUlZVWtnVkRjeWRFR3p2MGdzc3RwN183MndYY0F2em8wemJHdDlTTi1NV3NrRUVRUndSZW1fS3lGanFtdDhURTlrT1NtU2dnMHAwU2ZGOUNaQVZ4X3pJTmYzZHlVbTNwMlNTRjY1NUUzNGIwSEp2MTBObjdMc0NNWnh0amhsb2pWUFA3clQ3dUxLUm9BMlZObG93ZU05X1ZYZjBpbXVHa3FJdXdSdmJwNEdjSGZ1dUd1LUlQam1LeEZNNlFmNVk?oc=5",
    "published": "2026-12-27T03:10:00+00:00",
-   "snippet": "Early this month, an afternoon of live action, drama and experimentation happened in...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/11259520/landscape_ratio16x9/1600/900/70942675adf687a643eca63560e7c6f4/25C1B8CCED6ACBC28D3076AD041828A5/pix-theatre.jpg",
    "region": "Uganda",
    "category": "General"
@@ -2579,9 +2898,9 @@
    "id": "98181d74bef763b7",
    "title": "Why insured Ugandans face higher hospital bills, second-class service",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/magazines/people-power/why-insured-ugandans-face-higher-hospital-bills-second-class-service-11259352",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZG9FbVAyVGxjaWdWQ2lWaXZnZnNmNWFfektyS0pnTXRuS0lUcGxaaTZhelVIX3pUZldjSTZDTUt5SkZGNVBqRW1zSFFadFVtWUtqaUpMUVhhd0J6U2FoOUhVWmZSTlJmclByaXRsMDlnRUYzU3lPNlZEYVFkcVFvTXdpaDlDT0tCd2NQX0M1UndrN0hOVVdlaTZYREVfSF9yc24xR2Z5TXB4T2FyVkVSVlB2aTUxYkdVaVdCaVRwWUVRM2hZVFZQT3B1TlN2Zw?oc=5",
    "published": "2026-12-27T02:00:00+00:00",
-   "snippet": "Slow payments, rising treatment costs and years of losses are straining cover that only about...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/6898704/ce007f04a80f31a6964e02df3eba8f49/latest19pix-data.jpg",
    "region": "Uganda",
    "category": "Health"
@@ -2590,9 +2909,9 @@
    "id": "3d15c8738609234d",
    "title": "Religious paradox we must focus on this Boxing Day",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/oped/commentary/religious-paradox-we-must-focus-on-this-boxing-day-11259108",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWtwelRfUUtYYlpENFdqWHdfREN4QzVjTkNCYWl4ZUtkdkhXVDA3cXJpTlh5MFVpbTdiR3ZSeTdCLVhWSkdfRjRtNUtqdUpkRXUzd0c2ZWQtYjY3bXBtR1hJYWRlb0ltWkNhR3JJbGNFUW1xcnFUZVo1dy1kY1ZUVE0zRGhSNjUwVzB4NkRjdWJ2ZGQ4RU1mQ0xIZkJGanlWZ094WEpxNENBX0Q1?oc=5",
    "published": "2026-12-27T02:00:00+00:00",
-   "snippet": "In Uganda, professing to be religious appears to be more important than doing the right things.",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/image/7252848/landscape_ratio16x9/1600/900/f82fcaa954461c0b861e67f31647ccc/2D8F897631E7EE71D345061BB427A56C/coment004-pix.jpg",
    "region": "Uganda",
    "category": "Sports"
@@ -4405,9 +4724,9 @@
    "id": "196006b6fb925b0e",
    "title": "Four arrested, stolen Sembabule gun recovered after western Uganda robberies",
    "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/four-arrested-stolen-sembabule-gun-recovered-after-western-uganda-robberies-11261478",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaWFKSldGdk9zQTYwcU41bXRiNDRSY240c2Exa3Q0Ty01UTRTZmpHbVVQOUJxVU82TFRFSHlaX1FCT0NhTE1LdG1xdFNGQWpPNEl3OGhwa1BRYkRRWDZldXlqMGhSQzhwWHYtamVnRDBmUzVnRWlib3Y3SW5tY3M2UVJPZTZZSm1QNnJPam9QNmJqdlpzS18tbnR4N3dVWm1ra25GSmJzeXNGN3M1RGV4UkUyQlQyYXhpbVgtZGI1Sm1DeW5LZDdNWllwcw?oc=5",
    "published": "2026-12-26T11:48:13+00:00",
-   "snippet": "Police in western Uganda have arrested four suspects and recovered two AK-47 rifles—including...",
+   "snippet": "",
    "image": "https://www.monitor.co.ug/resource/blob/11261500/0a695b4d4e70c6cad04c1030f3f6f4d8/latest10pix-data.jpg",
    "region": "Uganda",
    "category": "General"
@@ -6184,6 +6503,17 @@
    "category": "General"
   },
   {
+   "id": "56b171fcad71f4eb",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "source": "Nile Post",
+   "url": "https://nilepost.co.ug/news/396890/south-african-influencer-sbahle-mpisane-33-found-dead-in-johannesburg",
+   "published": "2026-12-25T19:29:06+00:00",
+   "snippet": "",
+   "image": "https://nilepost.co.ug/new_cms/wp-content/uploads/2026/12/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg.webp",
+   "region": "Africa",
+   "category": "General"
+  },
+  {
    "id": "d9c65a2dde613e40",
    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
    "source": "Nile Post",
@@ -6191,17 +6521,6 @@
    "published": "2026-12-25T19:26:48+00:00",
    "snippet": "",
    "image": "https://nilepost.co.ug/new_cms/wp-content/uploads/2026/12/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg.webp",
-   "region": "Africa",
-   "category": "General"
-  },
-  {
-   "id": "56b171fcad71f4eb",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "source": "BBC Africa",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T19:26:38+00:00",
-   "snippet": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
    "region": "Africa",
    "category": "General"
   },
@@ -8481,325 +8800,6 @@
    "image": "https://www.thecitizen.co.tz/resource/image/11260376/landscape_ratio16x9/1600/900/8a65e931e85ed5b285e268bf333045e9/B17966215C32E19FEF93B39CCC1DBFE6/festives-excesses-pc.jpg",
    "region": "East Africa",
    "category": "Health"
-  },
-  {
-   "id": "4c1921739a46848f",
-   "title": "Why political tensions may continue to persist in 2027",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/news/national/why-political-tensions-may-continue-to-persist-in-2027-11260398",
-   "published": "2026-12-25T05:15:00+00:00",
-   "snippet": "Tanzania risks carrying unresolved political tensions into 2027 unless the government and...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260400/landscape_ratio16x9/1600/900/537edf9b12c5a88fd2872676c135ac9b/5DB5818FAF6D1169DFA5E27D13C21407/political-pc.jpg",
-   "region": "East Africa",
-   "category": "Politics"
-  },
-  {
-   "id": "21aa85f1cc804c0c",
-   "title": "Christmas desperation turns violent: Man hacked over bunch of matooke in Bukomansimbi",
-   "source": "Daily Monitor",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQei1DTy1XRDVlT0Q3Q0ZGb0w1TWtmN2Z1dXEtX0pWcFdFMzVzdGxINlJXTFNqbmxPcGNES05BMDdrS3pfbkxjMXdWT3AyZFhIVUhfZVc2TXlvRUdabU5hZExqaFhZUUFGeUxLZE1WZ0FuUS01WjlEU2JlamNxMkhBREF6cUN3Ynl2Zmc1OWxsdFlVSlozTkEzYmRYSlVjX2FZSlRPRlQwTl9Udkp5SUlpX05SZ3VTbWR5VHQ3NGlhaFc0blRPRERvRUlhNFE?oc=5",
-   "published": "2026-12-25T05:10:56+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Uganda",
-   "category": "General"
-  },
-  {
-   "id": "7e98f63cbc91c99b",
-   "title": "Dust from Masaka–Kyotera–Mutukula highway works hurting businesses, traders say",
-   "source": "Daily Monitor",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGtlcTVSTFdJTEt2cFVXTXpBWnhHS3E1TV84ZXN1X3hDUmdKNjNWMGxQQ29PMEE1YnJ1N19zYUc0bE9VaFpqZ3g1bENsSnVaUUJQM0dzODNSWm9RWTdvMWNpLVVzOUZXWGpObzJFUG5rNHV4YVV3TFl0SF9mcDJNcXU4ZDBxTC01YzZTOWJPYjUwU0pKbk5TNV9KYWw1bTZXSEhFeVVmbEJFR24tQ3dub3UyRVZFT0V6V2JqTVhtSUhKRkVublE?oc=5",
-   "published": "2026-12-25T05:08:41+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Uganda",
-   "category": "Business"
-  },
-  {
-   "id": "9f0174ee9aeaf69f",
-   "title": "How tourists visiting Zanzibar connect via dining experiences",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/magazines/sound-living/how-tourists-visiting-zanzibar-connect-via-dining-experiences-11260306",
-   "published": "2026-12-25T05:00:00+00:00",
-   "snippet": "Some tourists may have had their fill of sightseeing and beach activities and simply want to...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260316/landscape_ratio16x9/1600/900/32e2e0695dda54ab82dd238488f02733/87525E899B03908C5D50EEDF6332073F/zanzibar-pc.jpg",
-   "region": "East Africa",
-   "category": "General"
-  },
-  {
-   "id": "cee4915b571979af",
-   "title": "Sh1 trillion gender spending targets gaps in jobs, land and finance",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/business/sh1-trillion-gender-spending-targets-gaps-in-jobs-land-and-finance-11260344",
-   "published": "2026-12-25T05:00:00+00:00",
-   "snippet": "The government has set aside about Sh1.017 trillion for gender-related programmes in the...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260346/landscape_ratio16x9/1600/900/1b9419635140069a3324940378e6ab7d/7B070EDD68D0D175E03941186026618C/gender-pc.jpg",
-   "region": "East Africa",
-   "category": "Politics"
-  },
-  {
-   "id": "a4c99f0850d5e6d8",
-   "title": "The stars we lost, the industry we must build",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/magazines/the-stars-we-lost-the-industry-we-must-build-11260324",
-   "published": "2026-12-25T05:00:00+00:00",
-   "snippet": "The year 2026 was marked by the loss of several creative figures whose contributions left a...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260328/landscape_ratio16x9/1600/900/88c1a5b78692184188b6db773180c379/6F327CDA3AF34665C9A1F74CE1E57053/stars-we-lost-pc.jpg",
-   "region": "East Africa",
-   "category": "General"
-  },
-  {
-   "id": "3755cb2ffd49d357",
-   "title": "When ‘emergency lives’ are held hostage by greedy hospital staff",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/oped/when-emergency-lives-are-held-hostage-by-greedy-hospital-staff--11260334",
-   "published": "2026-12-25T05:00:00+00:00",
-   "snippet": "We are moving straight to our cardinal task of sharing linguistic gems we collected over the week.",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260336/landscape_ratio16x9/1600/900/112fc989798851ad837e18cbfb1b62a4/4A9F712F06C108E3085B5D820E080F79/sultan-pc.jpg",
-   "region": "East Africa",
-   "category": "Health"
-  },
-  {
-   "id": "e3b0fc2f970aa5f7",
-   "title": "Festive season brings relief and pressure for local households",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/news/national/festive-season-brings-relief-and-pressure-for-local-households-11260358",
-   "published": "2026-12-25T05:00:00+00:00",
-   "snippet": "As Tanzanians join the rest of the world in celebrating Christmas, they face financial pressure...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260360/landscape_ratio16x9/1600/900/ca4a15017769453f77bed7153e60ed5d/904EEF474FDF49260D4425138F5335BB/festives-pc.jpg",
-   "region": "East Africa",
-   "category": "General"
-  },
-  {
-   "id": "dd001cd2e18ad4b6",
-   "title": "Hainan Airlines launch first nonstop Beijing–Tanzania flights",
-   "source": "China Travel News",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4RUh4Qmh4WXJfZGpWaUxUYWoxcVRvRUxrOHBJNGFuaVhvbkhKbG91VGMtSmVLWnV6b2gzVzl3cldlNHNyZnRBRExDaUtGaE5MQXJFb1VFZXJKYTQ?oc=5",
-   "published": "2026-12-25T04:59:11+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "East Africa",
-   "category": "Tourism"
-  },
-  {
-   "id": "b9e035bad93e3164",
-   "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-   "published": "2026-12-25T04:58:44+00:00",
-   "snippet": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
-   "image": null,
-   "region": "World",
-   "category": "Tech"
-  },
-  {
-   "id": "727e382ff16ba7e7",
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-   "published": "2026-12-25T04:52:42+00:00",
-   "snippet": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
-   "image": null,
-   "region": "World",
-   "category": "Business"
-  },
-  {
-   "id": "5fef3af08a82c373",
-   "title": "Shalulile, Diarra, Gueye lead league’s individual awards race",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/sports/football/shalulile-diarra-gueye-lead-league-s-individual-awards-race-11260296",
-   "published": "2026-12-25T04:45:00+00:00",
-   "snippet": "Foreign players are increasingly dictating the race for individual honours in the Mainland...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260298/landscape_ratio16x9/1600/900/91e3518322602eda0be8203d4a44871c/CD101A3F10315B95FCA4E4203C99DD40/sgd-pc.jpg",
-   "region": "East Africa",
-   "category": "Sports"
-  },
-  {
-   "id": "7d1f5798b1df5443",
-   "title": "Flashnet bets on AI as online threats pose risks to personal data, privacy",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/business/flashnet-bets-on-ai-as-online-threats-pose-risks-to-personal-data-privacy-11260350",
-   "published": "2026-12-25T04:45:00+00:00",
-   "snippet": "Information and communications technology (ICT) service provider Flashnet has invested in...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260356/landscape_ratio16x9/1600/900/71704ba87d98ece873e209432ee05be8/490CE2A89C1BF3F3EB926FD28E6D3E6F/bets-ai-pc.jpg",
-   "region": "East Africa",
-   "category": "Tech"
-  },
-  {
-   "id": "161d6b3081e9e3d5",
-   "title": "The year in film: Big screens, bigger stories and unforgettable drama",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/news/entertainment/the-year-in-film-big-screens-bigger-stories-and-unforgettable-drama-11260382",
-   "published": "2026-12-25T04:45:00+00:00",
-   "snippet": "The 2026 screen calendar gave audiences plenty to talk about, with Tanzanian productions making...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260388/landscape_ratio16x9/1600/900/cb74a753c1ae4018ed1ca9d178a3488a/474A87D7D32DD889D8D9A2075B0C9295/film-pc.jpg",
-   "region": "East Africa",
-   "category": "General"
-  },
-  {
-   "id": "c959a57cb0b77b27",
-   "title": "Five stories that marked the year",
-   "source": "Africa News Agency",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3WU1hV08xdXp4Sm9iOG1YLUN6QTdUZEN5aUV0MllTVkZnaGhpU01tRWlrRUdkSzFkdTBXM0pZS3J2aWRncnFMako2N2FvSlVXTFlIWGNGZTlKRGJCVllpYWZweGVYTlJ6LUxrU1NBT3p5Y2s?oc=5",
-   "published": "2026-12-25T04:35:20+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Africa",
-   "category": "General"
-  },
-  {
-   "id": "ccc947f29f553f21",
-   "title": "FREDERICK MBAGADHI NKAYI: Uganda's indispensable pillar – Salim Saleh, the unsung hero",
-   "source": "PML Daily",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHpwZ29RZGtNWE9Ndi1JeXA0ekZobWJFX0h5SEptckNFSm9IS0dhZVFReko2OHFIb3JBSG9vMzl6d3NuVjA1Smd2VHVEdW1JdVNZcGFZSkQ4MGtDcG5DWWRNaFExbnJTaXJqdk96ZXFIMWhlcllRNDVrVGFTd0FIc25IQnBrRDN0QVY2c2xVUE5TUHd5UU5zY0tDaWNFcXNCNElzZjFjMHg3ZTZrM21WMFV3RHM2SEN0VmVKVQ?oc=5",
-   "published": "2026-12-25T04:31:38+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Uganda",
-   "category": "General"
-  },
-  {
-   "id": "09f1acf58898ec39",
-   "title": "Singida face TRA United after continental boost",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/sports/football/singida-face-tra-united-after-continental-boost-11260290",
-   "published": "2026-12-25T04:30:00+00:00",
-   "snippet": "Singida Black Stars return to Mainland Premier League action on Christmas Day with renewed...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260294/landscape_ratio16x9/1600/900/788a893c900113157cd4c2453f8ed08d/0D4BB9F00104BE8D8AE2D1DAB39EBE8A/tra-pc.jpg",
-   "region": "East Africa",
-   "category": "Sports"
-  },
-  {
-   "id": "a897d9a8c3165993",
-   "title": "Gen Mugisha Muntu released from military custody on Christmas Day",
-   "source": "Pulse Uganda",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWhqQU5zRVNkYXBwaWc1NldWYURzUUYzVUVRQUxzdHFmYl9CRm9ET0EzaTZQQ1FvQnBhZDAzOG5TbDBmdHkyaXU2a1NwRjBjVlFsSjBTX0JPemUtSy1fVTBDdG5BUm1FUzZwVnJDY0swQS1fSnkxRnFic3VjUnE4VjZ3NHdfQVBIYUlURl8zOA?oc=5",
-   "published": "2026-12-25T04:27:49+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Uganda",
-   "category": "General"
-  },
-  {
-   "id": "d984c73265c0feb8",
-   "title": "From Straw Sandals to a New Footprint in Africa",
-   "source": "Xinhua",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wdktmMDVwZmJNUlp4eENWMEpqS0l0TnRYV3pzREJ5Ul9YY2VnZ1lJSnJPZXp2M052SzVlVE92cTdmTml3a1JHVDFZendBT0RQcFNITm9JSmM3SXBweGEwQmNia3pTc19WZ3pCVHhIMTlPRTl3ZV9mOTBTQUU?oc=5",
-   "published": "2026-12-25T04:25:54+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Africa",
-   "category": "General"
-  },
-  {
-   "id": "17d7bb52373292d8",
-   "title": "Christmas Eve flooding hits California’s Bay Area",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-   "published": "2026-12-25T04:23:51+00:00",
-   "snippet": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
-   "image": null,
-   "region": "World",
-   "category": "General"
-  },
-  {
-   "id": "a99877f8fd26b019",
-   "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
-   "published": "2026-12-25T04:16:29+00:00",
-   "snippet": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
-   "image": null,
-   "region": "World",
-   "category": "Politics"
-  },
-  {
-   "id": "675a65804609dc98",
-   "title": "Mauritania joins Africa CDC pooled medicines buying scheme",
-   "source": "DNE Africa",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UWFF2eWZKSnJiNzRJWnFuczFMYnZQaWF4WXZ1RzhRRnlPUXRyVUxZek5pZEQ1TmJFYjVGQUZIblNTYmZxQVo3T3hwamlaUEtQVVVCZ25GTmhOUlJUNUxZUjQzZ0ZkTlpWTjhhb2hLVkdfdw?oc=5",
-   "published": "2026-12-25T04:16:15+00:00",
-   "snippet": "",
-   "image": null,
-   "region": "Africa",
-   "category": "General"
-  },
-  {
-   "id": "a3cc8b8c1fb668b7",
-   "title": "Brazilian giants Palmeiras target Abushiri for youth assessment",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/sports/football/brazilian-giants-palmeiras-target-abushiri-for-youth-assessment-11260278",
-   "published": "2026-12-25T04:15:00+00:00",
-   "snippet": "Young Africans (Yanga) forward Juma Abushiri is on the verge of an opportunity to launch his...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260284/landscape_ratio16x9/1600/900/7863c7b6e57bc04dd04baf0bc25416b7/6AE9FE29BF541C2533CF77CDB95114A4/abushiri-pc.jpg",
-   "region": "Africa",
-   "category": "General"
-  },
-  {
-   "id": "d6932128702bf805",
-   "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
-   "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/floods-kill-115-in-congo-s-capital-this-week-health-ministry-report-shows-11260646",
-   "published": "2026-12-25T04:13:07+00:00",
-   "snippet": "Poorly regulated urbanization has made Kinshasa vulnerable to flooding",
-   "image": "https://www.monitor.co.ug/resource/blob/11260648/d1d7a38bef5fc91dc6558a2b674093cb/drc01pix-data.jpg",
-   "region": "East Africa",
-   "category": "Health"
-  },
-  {
-   "id": "9b4dfe30c651405f",
-   "title": "2026: When Uganda's banks got richer, tighter and changed guards",
-   "source": "Daily Monitor",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMC0zY3E0QmZLeW5kb3BIYVljWU5XN1hqaUxnaUNyM1hRMFp1SXk3WmZtVWdYMk9tZllnSks1QVRWMVk2eDB1ZjNMZ1ZNOGR2OHMtTnlBaUYzTC1DV3RNTFZHbGk5RDVFbnAtQVo3YXFvMl9KWDBpelIxTHdCZEVYMmMxWU9uMDhHQzd5dEt0aHFaYjBpT1ZCd2FxVjdTY3loRFVQVVRFcDNabVIwYkxhWXIzMEEwVV9HUnFULWxR?oc=5",
-   "published": "2026-12-25T04:00:00+00:00",
-   "snippet": "",
-   "image": "https://www.monitor.co.ug/resource/image/11259640/landscape_ratio16x9/1600/900/88601df3a39be017754f6df9c74f258c/738B1F70FED3D62AF6B3820760AEBCB6/fin002pixxx.gif",
-   "region": "Uganda",
-   "category": "Business"
-  },
-  {
-   "id": "fa32d82a7581c83b",
-   "title": "How Jonathan Muwaganya clinched 2026 Prosecutor of the Year award",
-   "source": "Daily Monitor",
-   "url": "https://www.monitor.co.ug/uganda/news/national/how-jonathan-muwaganya-clinched-2026-prosecutor-of-the-year-award-11260326",
-   "published": "2026-12-25T04:00:00+00:00",
-   "snippet": "From the Ggaba daycare killings to the Masaka serial murder trial, Chief State Attorney...",
-   "image": "https://www.monitor.co.ug/resource/blob/11260438/27ae6d751e967ae5aea1f54ba6e56328/latest01pix-data.jpg",
-   "region": "Uganda",
-   "category": "General"
-  },
-  {
-   "id": "13ccba9eeb42b66d",
-   "title": "Lorita Borega makes waves with historic swimming achievements",
-   "source": "The Citizen (Tanzania)",
-   "url": "https://www.thecitizen.co.tz/tanzania/sports/lorita-borega-makes-waves-with-historic-swimming-achievements-11260274",
-   "published": "2026-12-25T04:00:00+00:00",
-   "snippet": "Tanzania's swimming ambitions are receiving a significant boost from the performances of young...",
-   "image": "https://www.thecitizen.co.tz/resource/image/11260276/landscape_ratio16x9/1600/900/a51bba710cb9ba1f44899e04bcc892d/64CD04EA3967E96F2D34E0E861F296B3/lorita-pc.jpg",
-   "region": "East Africa",
-   "category": "General"
-  },
-  {
-   "id": "300deebe6ee92ad8",
-   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "published": "2026-12-25T03:58:01+00:00",
-   "snippet": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
-   "image": null,
-   "region": "World",
-   "category": "Politics"
-  },
-  {
-   "id": "e893b45d5e440d41",
-   "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-   "published": "2026-12-25T03:45:37+00:00",
-   "snippet": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
-   "image": null,
-   "region": "East Africa",
-   "category": "General"
   }
  ]
 }
